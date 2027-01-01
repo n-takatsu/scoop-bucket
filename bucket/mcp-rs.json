@@ -1,5 +1,5 @@
 {
-    "version": "0.36.0",
+    "version": "0.37.0",
     "description": "MCP server that gives AI clients tools for WordPress, databases (PostgreSQL, MySQL, MariaDB) and external MCP plugins",
     "homepage": "https://n-takatsu.github.io/mcp-rs/",
     "license": "MIT|Apache-2.0",
@@ -9,9 +9,9 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/n-takatsu/mcp-rs/releases/download/v0.36.0/mcp-rs-v0.36.0-x86_64-pc-windows-msvc.zip",
-            "hash": "9acab1b1269e7f849a969d4dcacec849d28f2d541eaf1cf978c8361f93bd96b7",
-            "extract_dir": "mcp-rs-v0.36.0-x86_64-pc-windows-msvc"
+            "url": "https://github.com/n-takatsu/mcp-rs/releases/download/v0.37.0/mcp-rs-v0.37.0-x86_64-pc-windows-msvc.zip",
+            "hash": "c20ea1d9c8f6d348e5f7730ec16a02f90a4afe44a55969b49ce6395820946c72",
+            "extract_dir": "mcp-rs-v0.37.0-x86_64-pc-windows-msvc"
         }
     },
     "bin": "mcp-rs.exe",
